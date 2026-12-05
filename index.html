@@ -176,9 +176,30 @@ button{font:inherit;color:inherit}
    Unsplash. To use your own, save it in the images folder and write
    image: "images/<name>.jpg" (any JPG or PNG, landscape works best).
 ------------------------------------------------------------------- */
-const UPDATED = "December 4, 2026";
+const UPDATED = "December 5, 2026";
 
 const RECIPES = [
+  {
+    "id": "the-ultimate-ramen",
+    "image": "images/the-ultimate-ramen.jpg",
+    "title": "The Ultimate Ramen",
+    "status": "tryout",
+    "kind": "Main",
+    "notes": [
+      "The full recipe is not in the post; the creator sends it to people who comment on the reel."
+    ],
+    "source": {
+      "label": "@overthefirecooking on Instagram",
+      "url": "https://www.instagram.com/reel/Dgk3OH6MEy3/"
+    },
+    "saved": {
+      "from": "@overthefirecooking on Instagram",
+      "date": "2026-12-05",
+      "confidence": "low",
+      "note": "Could not read a full ingredient list from this post: No source holds a usable recipe. The caption only names the dish and says to comment to receive the recipe; the on-screen OCR is unreadable noise with no ingred. Open the original."
+    },
+    "linkOnly": true
+  },
   {
     "id": "5-quick-and-easy-dinner-ideas",
     "image": "images/5-quick-and-easy-dinner-ideas.jpg",

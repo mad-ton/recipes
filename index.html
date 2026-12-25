@@ -176,9 +176,52 @@ button{font:inherit;color:inherit}
    Unsplash. To use your own, save it in the images folder and write
    image: "images/<name>.jpg" (any JPG or PNG, landscape works best).
 ------------------------------------------------------------------- */
-const UPDATED = "December 24, 2026";
+const UPDATED = "December 25, 2026";
 
 const RECIPES = [
+  {
+    "id": "chopped-italian-salad-pizza",
+    "image": "images/chopped-italian-salad-pizza.jpg",
+    "title": "Chopped Italian Salad Pizza",
+    "status": "tryout",
+    "blurb": "A pizza topped with a chopped Italian salad of iceberg lettuce, salami and Parmigiano; the creator calls it delish and healthy.",
+    "kind": "Main",
+    "ingredients": [
+      {
+        "items": [
+          "Iceberg lettuce, thinly chopped",
+          "Onions",
+          "Salami",
+          "Parmigiano Reggiano",
+          "Black pepper",
+          "Breadcrumbs"
+        ]
+      }
+    ],
+    "steps": [
+      "Thinly chop the iceberg lettuce.",
+      "Whisk and emulsify the dressing.",
+      "Cook for 8 mins."
+    ],
+    "notes": [
+      "Ingredient list is incomplete: only fragments of the on-screen text were readable, and no amounts were given in any source.",
+      "The pizza base and the dressing ingredients could not be read from the post.",
+      "The on-screen text mentions something thinly sliced and something fried (\"fry half\"), but the items were unreadable.",
+      "The steps are fragments in the order they appeared on screen; what is cooked for 8 mins is not readable.",
+      "The audio is background music only and contains no recipe information."
+    ],
+    "source": {
+      "label": "@teds_zaza on Instagram",
+      "url": "https://www.instagram.com/reel/DgaZajLAz-Q/"
+    },
+    "saved": {
+      "from": "@teds_zaza on Instagram",
+      "date": "2026-12-25",
+      "confidence": "low",
+      "note": "Could not read a full ingredient list from this post: No source holds a usable ingredient list. The caption only names the dish, the audio is song lyrics, and the on-screen text OCR is mostly noise with a few reada. Open the original."
+    },
+    "linkOnly": true
+  },
   {
     "id": "beef-wellington-pizza",
     "image": "images/beef-wellington-pizza.jpg",

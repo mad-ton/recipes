@@ -176,9 +176,61 @@ button{font:inherit;color:inherit}
    Unsplash. To use your own, save it in the images folder and write
    image: "images/<name>.jpg" (any JPG or PNG, landscape works best).
 ------------------------------------------------------------------- */
-const UPDATED = "December 23, 2026";
+const UPDATED = "December 24, 2026";
 
 const RECIPES = [
+  {
+    "id": "beef-wellington-pizza",
+    "image": "images/beef-wellington-pizza.jpg",
+    "title": "Beef Wellington Pizza",
+    "status": "tryout",
+    "blurb": "A pizza take on beef Wellington with cremini mushrooms and a red wine and beef stock sauce.",
+    "kind": "Main",
+    "ingredients": [
+      {
+        "group": "Mushroom topping",
+        "items": [
+          "cremini mushrooms",
+          "cream"
+        ]
+      },
+      {
+        "group": "Red wine sauce",
+        "items": [
+          "shallots",
+          "red wine",
+          "beef stock"
+        ]
+      }
+    ],
+    "steps": [
+      "Cook the cremini mushrooms.",
+      "Add cream to the mushrooms.",
+      "Sweat the shallots.",
+      "Add red wine and reduce.",
+      "Add beef stock.",
+      "Season.",
+      "Bake the pizza at 550 F."
+    ],
+    "notes": [
+      "No amounts are given in any source.",
+      "The on-screen text was mostly unreadable; pizza dough, beef and other toppings are not legibly listed.",
+      "Bake time was on screen but unreadable; only the 550 F temperature could be read.",
+      "A 'chop up' step appears on screen, but what is chopped is unreadable.",
+      "Step order follows the order the text appeared in the video."
+    ],
+    "source": {
+      "label": "@teds_zaza on Instagram",
+      "url": "https://www.instagram.com/reel/DhVm5StgR_H/"
+    },
+    "saved": {
+      "from": "@teds_zaza on Instagram",
+      "date": "2026-12-24",
+      "confidence": "low",
+      "note": "Could not read a full ingredient list from this post: No source holds a usable ingredient list. The caption only names the dish, the spoken audio is song lyrics, and the on-screen text is mostly OCR noise with a fe. Open the original."
+    },
+    "linkOnly": true
+  },
   {
     "id": "egg-roll-nachos",
     "image": "images/egg-roll-nachos.jpg",

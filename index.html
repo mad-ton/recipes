@@ -176,9 +176,423 @@ button{font:inherit;color:inherit}
    Unsplash. To use your own, save it in the images folder and write
    image: "images/<name>.jpg" (any JPG or PNG, landscape works best).
 ------------------------------------------------------------------- */
-const UPDATED = "December 25, 2026";
+const UPDATED = "December 27, 2026";
 
 const RECIPES = [
+  {
+    "id": "sheet-pan-egg-bake",
+    "image": "images/sheet-pan-egg-bake.jpg",
+    "title": "Sheet Pan Egg Bake",
+    "status": "tryout",
+    "blurb": "Ten eggs baked flat with spinach, sun-dried tomatoes and feta, cut into eight squares for the week.",
+    "kind": "Breakfast",
+    "makes": "8 squares",
+    "protein": "17g",
+    "carbs": "5g",
+    "fat": "14g",
+    "calories": "210",
+    "ingredients": [
+      {
+        "items": [
+          "10 large eggs",
+          "½ cup milk (120 ml)",
+          "1 cup baby spinach, chopped (30 g)",
+          "½ cup sun-dried tomatoes, chopped (60 g)",
+          "½ cup crumbled feta (75 g)",
+          "½ tsp garlic powder",
+          "½ tsp dried oregano",
+          "½ tsp salt",
+          "¼ tsp black pepper",
+          "1 tbsp olive oil or cooking spray"
+        ]
+      }
+    ],
+    "steps": [
+      "Heat the oven to 375°F (190°C). Line a 9 x 13 inch rimmed baking sheet with parchment, or grease it lightly with the oil or spray.",
+      "Whisk the eggs, milk, garlic powder, oregano, salt and pepper until fully blended.",
+      "Pour into the pan and scatter the spinach, sun-dried tomatoes and feta over the top.",
+      "Bake 18 to 22 minutes, until the edges are lightly golden and the centre is set and reaches 160°F (71°C).",
+      "Cool slightly and cut into eight squares. Serve warm or at room temperature."
+    ],
+    "notes": [
+      "Calories and macros are per serving, as stated on the post's recipe slide.",
+      "One square is one serving."
+    ],
+    "source": {
+      "label": "@healthymealtoday on Instagram",
+      "url": "https://www.instagram.com/p/DhatCNWEU9p/?img_index=15"
+    },
+    "saved": {
+      "from": "@healthymealtoday on Instagram",
+      "date": "2026-12-27",
+      "confidence": "high",
+      "note": "One of seven recipes in the same photo post. Read from the recipe slide; check amounts against the original before cooking."
+    }
+  },
+  {
+    "id": "herb-roasted-salmon-with-asparagus-and-potatoes",
+    "image": "images/herb-roasted-salmon-with-asparagus-and-potatoes.jpg",
+    "title": "Herb Roasted Salmon with Asparagus and Potatoes",
+    "status": "tryout",
+    "blurb": "One sheet pan: baby potatoes get a head start, then salmon with dill, parsley and lemon, and garlicky asparagus.",
+    "kind": "Main",
+    "makes": "4 containers",
+    "protein": "40g",
+    "carbs": "36g",
+    "fat": "36g",
+    "calories": "620",
+    "ingredients": [
+      {
+        "items": [
+          "4 salmon fillets, 6 oz each (170 g)",
+          "1½ lb baby potatoes, halved (680 g)",
+          "1 lb asparagus, trimmed (454 g)",
+          "4 tbsp olive oil, divided (60 ml)",
+          "4 garlic cloves, minced",
+          "2 tsp dried dill (2 g), or 2 tbsp fresh dill",
+          "1 tsp dried parsley (1 g), or 2 tbsp fresh parsley",
+          "Salt and pepper to taste",
+          "1 lemon, sliced",
+          "Fresh dill and parsley, to garnish"
+        ]
+      }
+    ],
+    "steps": [
+      "Heat the oven to 400°F (205°C) and line a large baking sheet with parchment.",
+      "Toss the halved potatoes with 2 tbsp of the oil, salt and pepper. Spread on the sheet and roast 15 minutes.",
+      "While they roast, season the salmon with salt, pepper, dill and parsley, and drizzle with 1 tbsp of the oil.",
+      "Push the potatoes to the sides of the pan. Put the salmon in the centre with lemon slices on and around it.",
+      "Toss the asparagus with the last 1 tbsp of oil, the garlic, salt and pepper, and set it beside the salmon.",
+      "Roast 12 to 15 minutes more, until the salmon flakes easily and reaches 145°F (63°C), the potatoes are crisp and golden and the asparagus is tender.",
+      "Divide among four containers and garnish with fresh dill and parsley."
+    ],
+    "notes": [
+      "Calories and macros are per serving, as stated on the post's recipe slide."
+    ],
+    "source": {
+      "label": "@healthymealtoday on Instagram",
+      "url": "https://www.instagram.com/p/DhatCNWEU9p/?img_index=13"
+    },
+    "saved": {
+      "from": "@healthymealtoday on Instagram",
+      "date": "2026-12-27",
+      "confidence": "high",
+      "note": "One of seven recipes in the same photo post. Read from the recipe slide; check amounts against the original before cooking."
+    }
+  },
+  {
+    "id": "healthy-greek-chicken-bowls",
+    "image": "images/healthy-greek-chicken-bowls.jpg",
+    "title": "Healthy Greek Chicken Bowls",
+    "status": "tryout",
+    "blurb": "Marinated chicken over quinoa or rice with tomato, cucumber, red onion, olives and feta, and a tzatziki on the side. No pita.",
+    "kind": "Main",
+    "makes": "4 meal-prep bowls",
+    "protein": "48g",
+    "carbs": "20g",
+    "fat": "20g",
+    "calories": "475",
+    "ingredients": [
+      {
+        "group": "Chicken and marinade",
+        "items": [
+          "1½ lb boneless, skinless chicken thighs or breasts",
+          "2 tbsp olive oil",
+          "1½ tbsp lemon juice",
+          "1 tsp red wine vinegar",
+          "3 garlic cloves, minced",
+          "1½ tsp dried oregano",
+          "1 tsp paprika",
+          "½ tsp cumin",
+          "Salt and pepper to taste"
+        ]
+      },
+      {
+        "group": "Base and garnish",
+        "items": [
+          "2 cups cooked quinoa or rice",
+          "Extra dill or lemon juice (optional)"
+        ]
+      },
+      {
+        "group": "Greek salad",
+        "items": [
+          "1½ cups cherry tomatoes, halved",
+          "1 large cucumber, diced",
+          "½ medium red onion, thinly sliced",
+          "½ cup sliced black olives",
+          "¾ cup cubed feta"
+        ]
+      },
+      {
+        "group": "Tzatziki",
+        "items": [
+          "1 cup nonfat Greek yogurt",
+          "¼ cup grated cucumber, squeezed dry",
+          "1 garlic clove, minced",
+          "1 tbsp lemon juice",
+          "1 tbsp chopped fresh dill",
+          "Salt and pepper to taste"
+        ]
+      }
+    ],
+    "steps": [
+      "Cut the chicken into bite-sized pieces. Whisk the oil, 1½ tbsp lemon juice, vinegar, the 3 minced garlic cloves, oregano, paprika, cumin, salt and pepper, and toss with the chicken. Cover and refrigerate 30 minutes to 2 hours.",
+      "Heat a large skillet over medium-high. Cook the chicken 6 to 8 minutes, stirring now and then, until golden and the thickest pieces reach 165°F (74°C).",
+      "Mix the yogurt, grated cucumber, the remaining garlic clove, 1 tbsp lemon juice and the dill. Season, and refrigerate until serving.",
+      "Divide the quinoa or rice among four containers. Add the chicken, tomatoes, diced cucumber, onion, olives and feta, with the tzatziki alongside.",
+      "Finish with fresh dill or a squeeze of lemon if you like."
+    ],
+    "notes": [
+      "Calories and macros are per serving, as stated on the post's recipe slide.",
+      "Two small fractions on the slide were hard to read (the feta and the grated cucumber). Check them against the post before cooking."
+    ],
+    "source": {
+      "label": "@healthymealtoday on Instagram",
+      "url": "https://www.instagram.com/p/DhatCNWEU9p/?img_index=11"
+    },
+    "saved": {
+      "from": "@healthymealtoday on Instagram",
+      "date": "2026-12-27",
+      "confidence": "high",
+      "note": "One of seven recipes in the same photo post. Read from the recipe slide; check amounts against the original before cooking."
+    }
+  },
+  {
+    "id": "steak-rice-peppers-and-asparagus",
+    "image": "images/steak-rice-peppers-and-asparagus.jpg",
+    "title": "Steak, Rice, Peppers and Asparagus",
+    "status": "tryout",
+    "blurb": "Seared sirloin or flank steak sliced over white rice, with roasted bell peppers and asparagus.",
+    "kind": "Main",
+    "makes": "4 containers",
+    "protein": "42g",
+    "carbs": "43g",
+    "fat": "25g",
+    "calories": "565",
+    "ingredients": [
+      {
+        "items": [
+          "1½ lb sirloin or flank steak (680 g)",
+          "3 cups cooked white rice (465 g)",
+          "2 bell peppers, cut into strips (300 g)",
+          "1 lb asparagus, trimmed (454 g)",
+          "3 tbsp olive oil, divided (45 ml)",
+          "2 tsp garlic powder, divided (6 g)",
+          "1 tbsp butter (14 g)",
+          "Salt and pepper to taste"
+        ]
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F (220°C). If you are starting from dry rice, cook enough to give 3 cups.",
+      "Season both sides of the steak with salt, pepper and 1 tsp of the garlic powder.",
+      "Toss the peppers and asparagus with 2 tbsp of the oil, the rest of the garlic powder, salt and pepper. Spread in one layer on a large baking sheet.",
+      "Roast 15 to 18 minutes, until tender and lightly charred.",
+      "Meanwhile, heat the last 1 tbsp of oil in a large skillet over high heat. Sear the steak 4 to 5 minutes a side for medium (adjust for thickness), adding the butter near the end. Cook to at least 145°F (63°C).",
+      "Rest the steak 5 minutes, then slice thinly against the grain.",
+      "Divide the rice among four containers and top with steak, peppers and asparagus."
+    ],
+    "notes": [
+      "Calories and macros are per serving, as stated on the post's recipe slide."
+    ],
+    "source": {
+      "label": "@healthymealtoday on Instagram",
+      "url": "https://www.instagram.com/p/DhatCNWEU9p/?img_index=9"
+    },
+    "saved": {
+      "from": "@healthymealtoday on Instagram",
+      "date": "2026-12-27",
+      "confidence": "high",
+      "note": "One of seven recipes in the same photo post. Read from the recipe slide; check amounts against the original before cooking."
+    }
+  },
+  {
+    "id": "easy-chipotle-chicken-stuffed-peppers",
+    "image": "images/easy-chipotle-chicken-stuffed-peppers.jpg",
+    "title": "Easy Chipotle Chicken Stuffed Peppers",
+    "status": "tryout",
+    "blurb": "Bell pepper halves in place of tortillas, filled with chipotle chicken, black beans, corn and pico, with melted Monterey Jack.",
+    "kind": "Main",
+    "makes": "4 servings of 2 pepper halves",
+    "protein": "42g",
+    "carbs": "18g",
+    "fat": "18g",
+    "calories": "410",
+    "ingredients": [
+      {
+        "group": "Peppers and filling",
+        "items": [
+          "3 oven-baked chipotle chicken breasts, chopped",
+          "4 large bell peppers, halved and seeded",
+          "½ cup corn",
+          "½ cup black beans, rinsed and drained",
+          "1 cup fresh pico de gallo",
+          "1 to 2 tbsp Mrs. Dash Southwest Chipotle seasoning, or homemade chipotle seasoning",
+          "1 cup shredded Monterey Jack cheese"
+        ]
+      },
+      {
+        "group": "Optional toppings",
+        "items": [
+          "Homemade chipotle aioli",
+          "Fresh cilantro or lime wedges"
+        ]
+      }
+    ],
+    "steps": [
+      "Heat the oven to 400°F (200°C). Set the eight pepper halves cut side up in a baking dish.",
+      "In a large bowl, toss the cooked chicken with the corn, black beans, pico de gallo and chipotle seasoning.",
+      "Divide the mixture among the pepper halves, pressing gently to pack it in.",
+      "Roast 10 minutes, then take the dish out and sprinkle the cheese over the filling.",
+      "Bake 5 to 7 minutes more, until the cheese bubbles and the centre of the filling reaches 165°F (74°C).",
+      "Serve two halves each, with chipotle aioli and cilantro or lime if you like."
+    ],
+    "notes": [
+      "Calories and macros are per serving, as stated on the post's recipe slide.",
+      "Starts from chicken that is already cooked: the post does not give the chipotle chicken recipe."
+    ],
+    "source": {
+      "label": "@healthymealtoday on Instagram",
+      "url": "https://www.instagram.com/p/DhatCNWEU9p/?img_index=7"
+    },
+    "saved": {
+      "from": "@healthymealtoday on Instagram",
+      "date": "2026-12-27",
+      "confidence": "high",
+      "note": "One of seven recipes in the same photo post. Read from the recipe slide; check amounts against the original before cooking."
+    }
+  },
+  {
+    "id": "keto-italian-roll-ups-cheese-wrapped-subs",
+    "image": "images/keto-italian-roll-ups-cheese-wrapped-subs.jpg",
+    "title": "Keto Italian Roll-Ups (Cheese-Wrapped Subs)",
+    "status": "tryout",
+    "blurb": "An Italian sub with the bread left out: ham, salami and pepperoni rolled in cheese slices, packed with avocado, pickles and mini peppers.",
+    "kind": "Main",
+    "makes": "4 containers",
+    "protein": "38g",
+    "carbs": "8g",
+    "fat": "48g",
+    "calories": "620",
+    "ingredients": [
+      {
+        "group": "Roll-ups",
+        "items": [
+          "12 slices provolone or mozzarella (280 g)",
+          "8 slices deli ham (200 g)",
+          "12 slices salami (170 g)",
+          "12 slices pepperoni (85 g)",
+          "1 tsp Italian seasoning (2 g)"
+        ]
+      },
+      {
+        "group": "Sides",
+        "items": [
+          "2 medium avocados, sliced (300 g)",
+          "1 cup sliced pickles (150 g)",
+          "1 cup sliced mini bell peppers (150 g)"
+        ]
+      }
+    ],
+    "steps": [
+      "Lay the cheese slices on a clean surface, overlapping any torn edges so the filling stays in.",
+      "Cut the ham into strips and share it among the 12 cheese slices. Top each with a slice of salami and a slice of pepperoni.",
+      "Sprinkle the Italian seasoning over the meats.",
+      "Roll each cheese slice around its filling into a tight spiral, starting from one edge.",
+      "Cut each roll in half, or leave whole for packing.",
+      "Put three rolls (or six halves) in each of four containers and share out the avocado, pickles and mini peppers.",
+      "Seal and refrigerate until you eat."
+    ],
+    "notes": [
+      "Calories and macros are per serving, as stated on the post's recipe slide.",
+      "No cooking."
+    ],
+    "source": {
+      "label": "@healthymealtoday on Instagram",
+      "url": "https://www.instagram.com/p/DhatCNWEU9p/?img_index=5"
+    },
+    "saved": {
+      "from": "@healthymealtoday on Instagram",
+      "date": "2026-12-27",
+      "confidence": "high",
+      "note": "One of seven recipes in the same photo post. Read from the recipe slide; check amounts against the original before cooking."
+    }
+  },
+  {
+    "id": "chipotle-meatballs-with-sweet-potato-mash-and",
+    "image": "images/chipotle-meatballs-with-sweet-potato-mash-and.jpg",
+    "title": "Chipotle Meatballs with Sweet Potato Mash and Green Beans",
+    "status": "tryout",
+    "blurb": "Glazed beef meatballs with no breadcrumbs, over a sweet potato mash with green beans. A meal-prep box.",
+    "kind": "Main",
+    "makes": "4 meal-prep containers",
+    "protein": "44g",
+    "carbs": "32g",
+    "fat": "22g",
+    "calories": "520",
+    "ingredients": [
+      {
+        "group": "Meatballs",
+        "items": [
+          "1 to 1½ lb ground beef",
+          "2 garlic cloves, minced",
+          "½ to 1 tsp chipotle powder",
+          "½ tsp cumin",
+          "Dash of paprika",
+          "½ tsp salt",
+          "1 tbsp almond flour",
+          "1 tbsp coconut aminos"
+        ]
+      },
+      {
+        "group": "Glaze",
+        "items": [
+          "¼ cup coconut aminos",
+          "1 tbsp balsamic vinegar",
+          "Dash of chipotle powder"
+        ]
+      },
+      {
+        "group": "Sweet potato mash",
+        "items": [
+          "2 large sweet potatoes, peeled and cubed",
+          "½ tbsp butter or ghee",
+          "1 garlic clove, minced",
+          "¼ cup unsweetened almond milk, plus more if needed",
+          "Salt to taste"
+        ]
+      },
+      {
+        "group": "Green beans",
+        "items": [
+          "½ to 1 lb green beans, trimmed",
+          "Salt to taste"
+        ]
+      }
+    ],
+    "steps": [
+      "Boil the sweet potatoes in a large pot for about 25 minutes, until fork-tender.",
+      "Mix the beef with the 2 minced garlic cloves, chipotle powder, cumin, paprika, salt, almond flour and 1 tbsp coconut aminos. Shape 12 to 16 meatballs.",
+      "Sear the meatballs in a large skillet over medium heat, 3 minutes a side. Add the glaze ingredients and simmer about 5 minutes, turning to coat, until the glaze thickens and the meatballs reach 160°F (71°C).",
+      "Drain the potatoes. Warm the butter or ghee, the remaining garlic and the almond milk in the pot for 2 minutes, then add the potatoes and mash until smooth. Salt to taste.",
+      "Steam or sauté the green beans until tender and salt lightly.",
+      "Divide mash, beans and meatballs among four containers and spoon the extra glaze over the meatballs."
+    ],
+    "notes": [
+      "Calories and macros are per serving, as stated on the post's recipe slide."
+    ],
+    "source": {
+      "label": "@healthymealtoday on Instagram",
+      "url": "https://www.instagram.com/p/DhatCNWEU9p/"
+    },
+    "saved": {
+      "from": "@healthymealtoday on Instagram",
+      "date": "2026-12-27",
+      "confidence": "high",
+      "note": "One of seven recipes in the same photo post. Read from the recipe slide; check amounts against the original before cooking."
+    }
+  },
   {
     "id": "top-5-beef-sandwiches-of-2026",
     "image": "images/top-5-beef-sandwiches-of-2026.jpg",
